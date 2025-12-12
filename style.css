@@ -1,0 +1,133 @@
+
+body {
+    background-color: rgb(177, 237, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 50px;
+    padding: 10px;
+}
+
+.container {
+    max-width: 600px; 
+    margin: 0 auto; 
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); 
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0277bd; 
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 5px;
+    color: #666;
+}
+
+.card {
+    background: #f9fcff; 
+    border: 1px solid #e1f5fe;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #0277bd;
+    border-bottom: 2px solid #b3e5fc;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block; 
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="number"] {
+    width: 100%; 
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box; 
+    transition: border 0.3s ease;
+}
+
+input[type="number"]:focus {
+    border-color: #0277bd;
+    outline: none;
+    background-color: #fffde7; 
+}
+
+
+.btn-primary {
+    width: 100%;
+    padding: 15px;
+    background-color: #0091ea; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0069c0; 
+}
+
+.chart-container {
+    position: relative;
+    height: 300px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.summary-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #d32f2f;
+}
+
+.tips-section ul {
+    padding-left: 20px;
+}
+
+.tips-section li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+
+@media (max-width: 480px) {
+    body {
+        margin: 10px; 
+    }
+    .container {
+        padding: 15px;
+    }
+}

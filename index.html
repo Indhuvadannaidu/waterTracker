@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Water Usage Tracker</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>💧 Smart Water Tracker</h1>
+            <p>Track your daily impact on the environment</p>
+        </header>
+
+        <main>
+            <section class="card input-section">
+                <h2>Daily Usage Calculator</h2>
+                <form id="water-form">
+                    
+                    <div class="form-group">
+                        <label for="bathing">Bathing (Minutes in shower/Buckets):</label>
+                        <input type="number" id="bathing" placeholder="e.g. 15" required min="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="washing">Washing (Dish/Clothes loads):</label>
+                        <input type="number" id="washing" placeholder="e.g. 2" required min="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cooking">Cooking & Cleaning (Liters estimate):</label>
+                        <input type="number" id="cooking" placeholder="e.g. 10" required min="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="drinking">Drinking (Glasses):</label>
+                        <input type="number" id="drinking" placeholder="e.g. 8" required min="0">
+                    </div>
+
+                    <button type="submit" class="btn-primary">Calculate & Save</button>
+                </form>
+            </section>
+
+            <section class="card chart-section" style="display:none;" id="result-section">
+                <h2>Your Water Footprint</h2>
+                
+                <div class="chart-container">
+                    <canvas id="usageChart"></canvas>
+                </div>
+
+                <div class="summary-text">
+                    <h3>Total Usage: <span id="total-liters">0</span> Liters</h3>
+                </div>
+            </section>
+
+            <section class="card tips-section">
+                <h2>🌱 Tips to Save Water</h2>
+                <ul id="tips-list">
+                    <li>Turn off the tap while brushing your teeth (Saves ~6L/min).</li>
+                    <li>Fix leaky faucets immediately (Saves ~40L/day).</li>
+                    <li>Use a bucket instead of a shower for bathing.</li>
+                    <li>Run washing machines only with full loads.</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Smart Water Tracker Project</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
